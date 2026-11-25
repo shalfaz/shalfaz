@@ -36,31 +36,6 @@ I'm a Computer Science and Engineering student at the University of Liberal Arts
   <img src="https://skillicons.dev/icons?i=git,github,wordpress,figma" alt="Development tools" />
 </p>
 
-## 🚀 Featured Projects
-
-### 🌍 One World Hands — NGO & Donation Platform
-
-A responsive NGO platform featuring donation campaigns, dynamic content, and separate admin and volunteer authentication panels.
-
-**Technologies:** Next.js · TypeScript · MongoDB · Tailwind CSS
-
-[View Repository](https://github.com/shalfaz/one-world-hands)
-
-### 🛠️ TaskAnt — On-Demand Task & Service Marketplace
-
-A task marketplace featuring authentication, task posting, bidding, messaging, and reviews.
-
-**Technologies:** Next.js · TypeScript · Node.js · Express.js · MongoDB
-
-[Explore My GitHub](https://github.com/shalfaz)
-
-### 🧵 Shilpalay — Fashion & Heritage E-commerce
-
-A responsive e-commerce frontend featuring product layouts and category navigation.
-
-**Technologies:** Next.js · TypeScript · Tailwind CSS
-
-[Visit Website](https://shilpalay.com)
 
 ## 📊 GitHub Statistics
 
