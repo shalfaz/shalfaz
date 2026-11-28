@@ -21,7 +21,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently working as a **Junior Web Developer at Elitebanga Group**, architecting multi-tenant financial SaaS and e-commerce platforms.
+- 🔭 Currently working as a **Junior Software Engineer at Elitebanga Group**, architecting multi-tenant financial SaaS and e-commerce platforms.
 - 🏗️ Experienced in designing **5-tier RBAC hierarchies**, **maker-checker approval workflows**, **hybrid OAuth + JWT authentication**, and **AI-powered support widgets**.
 - 🎓 Pursuing a **B.Sc. in Computer Science and Engineering** at the **University of Liberal Arts Bangladesh (ULAB)**.
 - 🌐 Open to **Remote Junior Software Engineer / Full-Stack Developer** opportunities.
