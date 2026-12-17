@@ -40,4 +40,43 @@
 | **🛍️ Shilpalay** *(E-Commerce)* | Fashion & heritage e-commerce platform featuring synchronized Light theme persistence, dynamic product filtering, persistent cart, and secure checkout workflows. (`Next.js`, `JavaScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://shilpalay.vercel.app) \| [GitHub](https://github.com/shalfaz/shilpalay) |
 | **💄 Looklify** *(E-Commerce)* | Full-stack cosmetics e-commerce platform with category-based discovery, responsive product grids, order management, and Cloudinary media optimization. (`Next.js`, `JavaScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://looklify.vercel.app) \| [GitHub](https://github.com/shalfaz/looklify) |
 | **🏢 Elitebanga Group** *(Corporate)* | Multi-brand corporate website uniting **Jomidar**, **Shilpalay**, **Looklify**, **The Bengal Meridian**, **Mamar Kettle**, and **One World Hands** with bilingual (EN \| বাং) support, media hub, and career portal. (`Next.js`, `TypeScript`, `Tailwind CSS`) | [Live Demo](https://elitebangagroup.vercel.app) \| [GitHub](https://github.com/shalfaz/elitebangagroup) |
-| **🤝 One World Hands** *(NGO)* | NGO & donation management platform supporting dynamic fundraising campaigns, bilingual UI, and separate role-based dashboards for Admins and Volunteers. (`Next.js`, `TypeScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](
+| **🤝 One World Hands** *(NGO)* | NGO & donation management platform supporting dynamic fundraising campaigns, bilingual UI, and separate role-based dashboards for Admins and Volunteers. (`Next.js`, `TypeScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://one-world-hands.vercel.app) \| [GitHub](https://github.com/shalfaz/one-world-hands) |
+| **🚌 Kotodur** *(Simulation)* | Urban transit, bus-bunching simulation, and route-discovery web application designed to simplify daily public commute navigation. (`Next.js`, `TypeScript`, `Tailwind CSS`) | [Live Demo](https://kotodur.vercel.app) \| [GitHub](https://github.com/shalfaz/kotodur) |
+
+---
+
+### 🛠️ Tech Stack
+
+#### **Frontend & UI**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma" alt="Frontend technologies" />
+</p>
+
+#### **Backend, Database & Auth**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,supabase" alt="Backend and database technologies" />
+</p>
+
+#### **Tools, Cloud & Deployment**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode,postman,wordpress" alt="Development tools" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=shalfaz&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=shalfaz&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shalfaz&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Build it. Understand it. Improve it." 🚀</i>
+</p>
