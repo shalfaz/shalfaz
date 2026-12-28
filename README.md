@@ -3,6 +3,12 @@
 </p>
 
 <p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&repeat=true&width=640&lines=%3E+Software+Developer;%3E+Next.js+%26+React+Specialist;%3E+Automation+%26+API+Integrations" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
   Building scalable multi-tenant SaaS platforms, AI-integrated web applications, and high-converting e-commerce systems with <b>Next.js, React, TypeScript, and MongoDB</b>.
 </p>
 
@@ -37,10 +43,9 @@
 | **🛡️ MergeGuard** *(AI DevTool)* | AI-powered GitHub Pull Request reviewer & auto-fixer featuring webhook signature verification, static security checks paired with Gemini AI, `/fix` commits on PR head branches with protected-branch guards, and PR simulation analytics. (`Next.js`, `TypeScript`, `MongoDB`, `Octokit`, `Gemini API`) | [Live Demo](https://mergeguard-co.vercel.app) \| [GitHub](https://github.com/shalfaz/mergeguard) |
 | **💰 KoriKhata** *(SaaS)* | Multi-tenant BDT (৳) financial ledger & expense management platform for **Elitebanga Group** with strict tenant isolation, 5-tier RBAC, and maker-checker voucher approval pipelines. (`Next.js 16`, `TypeScript`, `MongoDB`, `NextAuth.js`, `Cloudinary`) | [Live Demo](https://korikhata.vercel.app) \| [GitHub](https://github.com/shalfaz/korikhata) |
 | **🐜 TaskAnt** *(Marketplace)* | Local task & delivery assistance marketplace across 8 service categories featuring peer-to-peer bidding, hybrid Firebase + HTTP-only JWT auth, and a bilingual (EN/BN) **Gemini 2.5 Flash** AI support assistant. (`Next.js`, `TypeScript`, `MongoDB`, `Firebase`, `Gemini API`) | [Live Demo](https://taskant.vercel.app) \| [GitHub](https://github.com/shalfaz/taskant) |
-| **📰 The Bengal Meridian** *(News CMS)* | Bilingual (EN \| বাং) digital news portal and newsroom CMS under **Elitebanga Group** with structured editorial workflows, category/article views, and media optimization. (`Next.js`, `TypeScript`, `MongoDB`, `Cloudinary`, `Tailwind CSS`) | [Live Demo](https://the-bengal-meridian.vercel.app) \| [GitHub](https://github.com/shalfaz/the-bengal-meridian) |
+| **📰 The Bengal Meridian** *(News CMS)* | Bilingual (EN \| বাং) digital news portal and newsroom CMS with structured editorial workflows, category/article views, and media optimization. (`Next.js`, `TypeScript`, `MongoDB`, `Cloudinary`, `Tailwind CSS`) | [Live Demo](https://the-bengal-meridian.vercel.app) \| [GitHub](https://github.com/shalfaz/the-bengal-meridian) |
 | **🛍️ Shilpalay** *(E-Commerce)* | Fashion & heritage e-commerce platform featuring synchronized Light theme persistence, dynamic product filtering, persistent cart, and secure checkout workflows. (`Next.js`, `JavaScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://shilpalay.vercel.app) \| [GitHub](https://github.com/shalfaz/shilpalay) |
 | **💄 Looklify** *(E-Commerce)* | Full-stack cosmetics e-commerce platform with category-based discovery, responsive product grids, order management, and Cloudinary media optimization. (`Next.js`, `JavaScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://looklify.vercel.app) \| [GitHub](https://github.com/shalfaz/looklify) |
-| **🏢 Elitebanga Group** *(Corporate)* | Multi-brand corporate website uniting **Jomidar**, **Shilpalay**, **Looklify**, **The Bengal Meridian**, **Mamar Kettle**, and **One World Hands** with bilingual (EN \| বাং) support, media hub, and career portal. (`Next.js`, `TypeScript`, `Tailwind CSS`) | [Live Demo](https://elitebangagroup.vercel.app) \| [GitHub](https://github.com/shalfaz/elitebangagroup) |
 | **🤝 One World Hands** *(NGO)* | NGO & donation management platform supporting dynamic fundraising campaigns, bilingual UI, and separate role-based dashboards for Admins and Volunteers. (`Next.js`, `TypeScript`, `MongoDB`, `NextAuth.js`, `Tailwind CSS`) | [Live Demo](https://one-world-hands.vercel.app) \| [GitHub](https://github.com/shalfaz/one-world-hands) |
 | **🚌 Kotodur** *(Simulation)* | Urban transit, bus-bunching simulation, and route-discovery web application designed to simplify daily public commute navigation. (`Next.js`, `TypeScript`, `Tailwind CSS`) | [Live Demo](https://kotodur.vercel.app) \| [GitHub](https://github.com/shalfaz/kotodur) |
 
