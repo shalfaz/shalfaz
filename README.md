@@ -1,5 +1,6 @@
-<h1 align="center">Hi there, I'm Shohan Hossain Alfaz 👋</h1>
-<h3 align="center">Junior Software Engineer | Full-Stack Web Developer 🇧🇩</h3>
+<p align="center">
+  <img src="./banner.jpeg" alt="Shohan Hossain Alfaz - Junior Software Engineer & Full-Stack Web Developer" width="100%" />
+</p>
 
 <p align="center">
   Building scalable multi-tenant SaaS platforms, AI-integrated web applications, and high-converting e-commerce systems with <b>Next.js, React, TypeScript, and MongoDB</b>.
